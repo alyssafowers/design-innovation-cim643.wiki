@@ -4,7 +4,9 @@
 
 When Professor Tran gave us LUMA Institute worksheets to guide our initial interviews, I thought, <i>three questions? Really?</i> I doubted that I could get to anything substantive by only asking three questions. However, having only three questions prepared didn't mean I only asked three questions. By asking broad open-ended questions, I got a sense of what mattered most to my interviewees. I listened carefully and asked follow-up questions that got at what they were actually saying, not what I guessed they might say before the interview. My only problem with the LUMA sheets was that I ran out of room for notes!
 
+![Front side of LUMA interview worksheets](https://github.com/alyssafowers/design-innovation-cim643/blob/master/IMG_9201.JPG?raw=true)
 
+![Back side of LUMA interview worksheets](https://github.com/alyssafowers/design-innovation-cim643/blob/master/IMG_9202.JPG?raw=true)
 
 ### Interview One: Shaylee F.
 Shaylee is a university student studying dance, including contemporary and ballet. She frequently attends and performs in live arts performances.
