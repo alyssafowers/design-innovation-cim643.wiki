@@ -6,7 +6,7 @@ When Professor Tran gave us LUMA Institute worksheets to guide our initial inter
 
 
 
-###Interview One: Shaylee F.
+### Interview One: Shaylee F.
 Shaylee is a university student studying dance, including contemporary and ballet. She frequently attends and performs in live arts performances.
 
 Observations:
@@ -16,7 +16,7 @@ Observations:
 * She said that as a dancer and an audience member, she has found that facial expressions really help audiences/dancers to connect to each other. She mentioned that she also recently went to see Cinderella, which was great because she enjoys that show, but also likes to see how that ballet is interpreted differently by different companies.
 * The last time she didn’t go to a show was simply because she got too busy.
 
-Interview: Mandy A.
+### Interview Two: Mandy A.
 Currently sings in a chorale, directs school plays at the high school where she teaches English, former actress.
 
 * The most recent performance that her chorale did was their spring concert: “A Symphony of Song and Words,” which included music based on published poetry. They don’t have their own performance space and instead performed in a high school auditorium (that time--they go to different venues). There was a turnout of about 100-115 people, which was good for that particular ensemble. The perfomance was advertised with a radio ad, on Google, and over word of mouth. They’re going to hire a marketing firm for their upcoming shows so she thinks that will help. Many people come for CHristmas concerts, and then get weirded out that the chorale doesn’t do Christmas songs per se, but Spanish masses and Hebrew chants (for instance). This chorale tends to do somewhat obscure songs. 
