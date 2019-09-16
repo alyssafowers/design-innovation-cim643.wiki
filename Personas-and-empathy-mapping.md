@@ -2,6 +2,8 @@
 
 The team's first attempts at personas were very detailed, focused, and imaginative... and unfortunately, very focused on the stakeholder instead of the user!
 
+![Notes and post-it notes on a whiteboard about creating a persona](https://github.com/alyssafowers/design-innovation-cim643/blob/master/IMG_9306.JPG?raw=true)
+
 Sorry Anais--your life as an orchestral pianist and secret trap/piano artist is really interesting, but it's not going to get us where we need to be. However, we did decide that we wanted to focus on classical music for this project.
 
 # Personas: Attempt 2
