@@ -1,0 +1,1 @@
+In class this week, we shared our personas with another team and thought through some changes we might want to make. The other group had interesting themes that we hadn't included. For instance
