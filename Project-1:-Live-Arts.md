@@ -7,3 +7,5 @@
 [Precedent research: Subtropical Experiments (September 14)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Precedent-research:-Subtropical-Experiments)
 
 [Scenarios (September 19-23)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Scenarios-(September-19-to-23))
+
+[https://github.com/alyssafowers/design-innovation-cim643/wiki/Wrapping-up-(Sept-24-Oct-1)](Wrapping up (September 24-October 1))
