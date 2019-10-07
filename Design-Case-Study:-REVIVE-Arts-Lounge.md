@@ -62,3 +62,12 @@ Jim's Scenario ([See the video here!](https://vimeo.com/364804953))
 ![A drawing of a man and woman at a formal event](https://github.com/alyssafowers/design-innovation-cim643/blob/master/Jim%20scenario.jpeg?raw=true)
 
 # Final concept
+REVIVE Music Lounge is a month-long event featuring music inspired by popular culture in an immersive environment. The month is split into five shows, each based on crowd favorites. 
+
+Shows are segmented into 40-minute acts. Audiences can come and go in between each act and use their tickets to return all week. 
+
+Shows will be held in different places throughout Miami that match the themes of the shows. For instance, the Great Gatsby show will be held at Vizcaya, a Gilded Age mansion that is currently open as a museum and event venue, and the Game of Thrones show will be held at Coral Castle, an otherworldly structure built out of coral.
+
+After the performances, the space turns into a lounge where audiences can hang out and enjoy the interactive multimedia installations. Immersive, pop-culture influenced experiences make classical music engaging, social, and sharable.
+
+We hope to see you soon at REVIVE Music Lounge!
