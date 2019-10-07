@@ -8,4 +8,5 @@
 
 [Scenarios (September 19-23)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Scenarios-(September-19-to-23))
 
-[Wrapping up (September 24-October 1)]([https://github.com/alyssafowers/design-innovation-cim643/wiki/Wrapping-up-(Sept-24-Oct-1))
+[Wrapping up (September 24-October 1)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Wrapping-up-(Sept-24-Oct-1))
+
