@@ -1,6 +1,6 @@
-Week One: Project Briefing (October 15 to October 21)
+[Week One: Project Briefing (October-15-to-October-21)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Week-One:-Project-Briefing-(October-15-to-October-21))
 
-Week Two: Stakeholder Mapping (October 22 to October 28)
+[Week Two: Stakeholder Mapping (October 22 to October 28)](https://github.com/alyssafowers/design-innovation-cim643/wiki/Week-Two:-Stakeholder-Mapping-(October-22-to-October-28))
 
 Week Three: Interviews (October 29 to November 4)
 
