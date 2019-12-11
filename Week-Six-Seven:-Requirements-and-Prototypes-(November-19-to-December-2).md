@@ -1,0 +1,1 @@
+Defining what happens in the interface, finalizing what happens with interface, starting to build prototypes
